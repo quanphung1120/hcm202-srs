@@ -28,6 +28,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "(Kiểu hỏi khác: Theo Hồ Chí Minh, muốn xây dựng chủ nghĩa xã hội trước hết cần có cái gì?\n=>Con người xã hội chủ nghĩa)\n(Kiểu hỏi khác: Theo Hồ Chí Minh muốn xây dựng chủ nghĩa xã hội, trước hết cần có:\n=> Con người xã hội chủ nghĩa.)",
+"flag": "",
 "imgs": []
 },
 {
@@ -58,6 +59,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "(Kiểu hỏi khác: Theo Hồ Chí Minh, cách làm trong xây dựng xã hội mới là:\nA. Tranh thủ tối đa sự giúp đỡ, viện trợ quốc tế\nB. Đem của dân, tài dân, sức dân làm lợi cho dân\nC. Kết hợp cải tạo xã hội cũ với xây dựng xã hội mới\nD. Kết hợp xây dựng và bảo vệ đất nước)",
+"flag": "",
 "imgs": []
 },
 {
@@ -88,6 +90,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -118,6 +121,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -144,6 +148,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -174,6 +179,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -204,6 +210,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -234,6 +241,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -264,6 +272,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "(Kiểu hỏi khác: Phạm vi vận dụng tư tưởng Hồ Chí Minh là đối tượng nào?\nA. Đối với cách mạng Việt Nam\nB. Đối với các nước tư sản\nC. Đối với mọi quốc gia, dân tộc\nD. Đối với cách mạng giải phóng dân tộc ở Việt Nam)",
+"flag": "",
 "imgs": []
 },
 {
@@ -290,6 +299,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "(Kiểu hỏi khác: Năm 1946 Hồ Chí Minh ví chính sách đối với Pháp sau khi giành độc lập như chính sách gì?\nA. Tạm hòa\nB. Câu Tiễn\nC. Tạm thời\nD. Thân thiện và hoà bình)",
+"flag": "",
 "imgs": []
 },
 {
@@ -316,6 +326,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -346,6 +357,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -376,6 +388,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -406,6 +419,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -436,6 +450,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -466,6 +481,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -496,6 +512,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "(Kiểu hỏi khác: Hồ Chí Minh vạch ra nhiệm vụ hàng đầu của cách mạng ở thuộc địa là)",
+"flag": "",
 "imgs": []
 },
 {
@@ -522,6 +539,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -552,6 +570,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -582,6 +601,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -612,6 +632,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -642,6 +663,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "(Kiểu hỏi khác: Hồ Chí Minh nhìn nhận con người như điều gì?\nA. Chỉnh thể\nB. Tế bào\nC. Xã hội\nD. Cộng đồng)",
+"flag": "",
 "imgs": []
 },
 {
@@ -672,6 +694,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -702,6 +725,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -728,6 +752,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -758,6 +783,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "(Kiểu hỏi khác:\nTheo tư tưởng Hồ Chí Minh, văn hoá có chức năng:\na. Bồi dưỡng tư tưởng đúng đắn và tình cảm cao đẹp cho con người.\nb. Nâng cao dân trí.\nc. Bồi dưỡng những phẩm chính tốt đẹp, những phong cách, lối sống lành mạnh, luôn hướng con người vươn tới cái chân, cái thiện, cái mỹ, không ngừng hoàn thiện bản thân mình.\nd. Tất cả các phương án.)",
+"flag": "",
 "imgs": []
 },
 {
@@ -784,6 +810,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -814,6 +841,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -844,6 +872,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -874,6 +903,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "( Đánh giá cán bộ phải khách quan, toàn diện, công tâm, minh bạch )",
+"flag": "",
 "imgs": []
 },
 {
@@ -904,6 +934,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -934,6 +965,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -964,6 +996,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -990,6 +1023,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1016,6 +1050,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1042,6 +1077,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1072,6 +1108,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1102,6 +1139,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1132,6 +1170,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1162,6 +1201,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1188,6 +1228,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1218,6 +1259,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1248,6 +1290,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1278,6 +1321,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1308,6 +1352,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1338,6 +1383,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "(Hồ Chí Minh lần đầu tiên đưa ra định nghĩa văn hóa vào lúc nào?\nA. Vào thời gian Bác ở Pháp\nB. Vào thời điểm thành lập Đảng\nC. Vào thời gian đang ở nhà tù của Tưởng Giới Thạch\nD. Vào thời điểm đọc Tuyên Ngôn Độc lập)",
+"flag": "",
 "imgs": []
 },
 {
@@ -1368,6 +1414,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1394,6 +1441,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1420,6 +1468,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "(Kiểu hỏi khác: Theo tư tưởng Hồ Chí Minh thì đoàn kết trước hết là phải đoàn kết như thế nào?\nA. Toàn dân\nB. Toàn quân\nC. Toàn Đảng\nD. Toàn giai cấp)",
+"flag": "",
 "imgs": []
 },
 {
@@ -1450,6 +1499,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "(Kiểu hỏi khác:\nHồ Chí Minh cho rằng văn hóa có tính:\nA. Dân tộc, khoa học và đại chúng\nB. Dân tộc, khoa học và nhân dân\nC. Dân tộc, khoa học và nhân bản)",
+"flag": "",
 "imgs": []
 },
 {
@@ -1480,6 +1530,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1506,6 +1557,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1532,6 +1584,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1558,6 +1611,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1584,6 +1638,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1614,6 +1669,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1644,6 +1700,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1674,6 +1731,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1700,6 +1758,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1730,6 +1789,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1756,6 +1816,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1782,6 +1843,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1812,6 +1874,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "(Câu hỏi khác: Khi nói về nghĩa rộng của văn hóa, Hồ Chí Minh đã đề cập vì lí do gì mà con người sáng tạo ra các giá trị của văn hóa?)",
+"flag": "",
 "imgs": []
 },
 {
@@ -1842,6 +1905,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1872,6 +1936,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "(Đâu là phương án chính xác nhất và đầy đủ nhất theo quan điểm Hồ Chí Minh về văn hóa?)",
+"flag": "",
 "imgs": []
 },
 {
@@ -1902,6 +1967,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1928,6 +1994,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1958,6 +2025,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1984,6 +2052,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2010,6 +2079,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2036,6 +2106,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2062,6 +2133,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2088,6 +2160,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2114,6 +2187,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "(Kiểu hỏi khác: Theo quan điểm Hồ Chí Minh, khái quát dân chủ có ý nghĩa là gì?\nA. Dân là chủ và dân làm chủ\nB. Dân là người chủ\nC. Dân làm quản lý\nD. Dân làm người chủ)",
+"flag": "",
 "imgs": []
 },
 {
@@ -2144,6 +2218,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2174,6 +2249,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2204,6 +2280,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2230,6 +2307,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2256,6 +2334,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2286,6 +2365,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2316,6 +2396,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2346,6 +2427,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2376,6 +2458,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2406,6 +2489,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2436,6 +2520,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2466,6 +2551,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2492,6 +2578,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "(Kiểu hỏi khác: Đâu là đáp án chính xác nhất về Đảng theo tư tưởng Hồ Chí Minh?\nf\nB. Một Đảng mà giấu giếm khuyết điểm của mình là một đảng cần phải xóa bỏ\nC. Một Đảng mà giấu giếm khuyết điểm của mình là một đảng cần phải thay thế\nD. Một Đảng mà giấu giếm khuyết điểm của mình là một đảng cần phải thay đổi)",
+"flag": "",
 "imgs": []
 },
 {
@@ -2522,6 +2609,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2552,6 +2640,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2582,6 +2671,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2612,6 +2702,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2638,6 +2729,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "(Kiểu hỏi khác:\nTheo quan điểm của Hồ Chí Minh, phẩm chất đạo đức nào là quan trọng nhất, bao trùm nhất, chi phối các phẩm chất khác?\nTrong các mệnh đề về đạo đức của mình, theo Hồ Chí Minh, đâu là cái đức lớn nhất\nĐầu là một trong những chuẩn mực đạo đức cách mạng trong tư tưởng Hồ Chí Minh?)",
+"flag": "",
 "imgs": []
 },
 {
@@ -2664,6 +2756,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "(Kiểu hỏi khác: Đoạn viết dưới đây ghi tóm tắt lời giải thích của Hồ Chí Minh về cần, kiệm, liêm, chính. Hỏi: Điểm tóm tắt nào đã bị ghi nhầm nội dung?\nA. Cần là lao động cần cù, siêng năng, lao động có kế hoạch, sáng tạo và có năng suất lao động cao...\nB. Kiệm là không xa xỉ, không hoang phí, không bừa bãi...\nC. Liêm là luôn tôn trọng của công và của dân, không tham tiền của, địa vị, danh tiếng.\nD. Chính là trong sạch, không tham lam đồng xu, hạt thóc của nhà nước, của dân.)",
+"flag": "",
 "imgs": []
 },
 {
@@ -2690,6 +2783,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2716,6 +2810,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2746,6 +2841,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2772,6 +2868,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2802,6 +2899,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2828,6 +2926,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2858,6 +2957,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2888,6 +2988,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2918,6 +3019,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2944,6 +3046,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2974,6 +3077,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "( tháng 2 năm 1951)",
+"flag": "",
 "imgs": []
 },
 {
@@ -3000,6 +3104,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3030,6 +3135,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3060,6 +3166,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3090,6 +3197,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3116,6 +3224,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3146,6 +3255,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3176,6 +3286,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3206,6 +3317,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3236,6 +3348,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3262,6 +3375,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3292,6 +3406,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3322,6 +3437,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3348,6 +3464,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3378,6 +3495,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3408,6 +3526,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3438,6 +3557,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3468,6 +3588,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3498,6 +3619,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3528,6 +3650,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3554,6 +3677,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "(Hồ Chí Minh đã khẳng định vị trí, vai trò của đại đoàn kết toàn dân tộc như thế nào?\nA. Đại đoàn kết toàn dân tộc là vấn đề có ý nghĩa chiến lược, quyết định thành công của cách mạng\nB. Đại đoàn kết toàn dân tộc là vấn đề có ý nghĩa sống còn, quyết định thành công cách mạng\nC. Đại đoàn kết toàn dân tộc là vấn đề có ý nghĩa lịch sử, quyết định thành công của cách mạng\nD. Đại đoàn kết toàn dân tộc là vấn đề có ý nghĩa đặc biệt quan trọng, quyết định thành công của cách)",
+"flag": "",
 "imgs": []
 },
 {
@@ -3584,6 +3708,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "(Kiểu hỏi khác: Theo Hồ Chí Minh, thực hiện đại đoàn kết dân tộc phải đoàn kết được với ai?\nA. Đại đoàn kết toàn dân\nB. Đại đoàn kết toàn kết giai cấp\nC. Đại đoàn kết rộng rãi\nD. Đoàn kết với công nông)",
+"flag": "",
 "imgs": []
 },
 {
@@ -3614,6 +3739,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3644,6 +3770,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3674,6 +3801,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3704,6 +3832,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3734,6 +3863,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3760,6 +3890,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "(Kiểu hỏi khác: Theo Hồ Chí Minh, xây dựng khối đại đoàn kết toàn dân phải đứng vững trên lập trường nào?\nA. Lập trường giai cấp công nhân, giải quyết hài hòa mối quan hệ giai cấp - dân tộc\nB. Lập trường giai cấp tư sản, ưu tiên đấu tranh giai cấp\nC. Lập trường giai cấp nông dân, ưu tiên đấu tranh ruộng đất\nD. Lập trường trí thức, ưu tiên phát triển khoa học công nghệ)",
+"flag": "",
 "imgs": []
 },
 {
@@ -3790,6 +3921,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3820,6 +3952,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3850,6 +3983,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3880,6 +4014,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3910,6 +4045,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3940,6 +4076,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3970,6 +4107,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4000,6 +4138,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4030,6 +4169,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4056,6 +4196,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4086,6 +4227,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4112,6 +4254,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "(Khi so sánh vẽ bản chất của Nhật và Pháp, Hồ chí Minh nhận định như thế nào?\nA. Chẳng khác gì nhau\nB. Khác nhau\nC. Rất đặc biệt\nD. Giống nhau)",
+"flag": "",
 "imgs": []
 },
 {
@@ -4142,6 +4285,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4172,6 +4316,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4198,6 +4343,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4228,6 +4374,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4259,6 +4406,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4289,6 +4437,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4319,6 +4468,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4345,6 +4495,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4375,6 +4526,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4405,6 +4557,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4435,6 +4588,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4465,6 +4619,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4495,6 +4650,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4525,6 +4681,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4551,6 +4708,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "(Kiểu hỏi khác: Một trong những nội dung về xây dựng nhà nước có hiệu lực pháp lý mạnh mẽ theo tư tưởng Hồ Chí Minh là)",
+"flag": "",
 "imgs": []
 },
 {
@@ -4581,6 +4739,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4611,6 +4770,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4637,6 +4797,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4663,6 +4824,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "(Kiểu hỏi khác: \"Chủ nghĩa ... có ưu điểm là chính sách của nó phù hợp với điều kiện nước ta\". Hồ Chí Minh đang nói đến chủ nghĩa nào?\n=> Tôn Dật Tiên)",
+"flag": "",
 "imgs": []
 },
 {
@@ -4693,6 +4855,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4723,6 +4886,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4749,6 +4913,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4775,6 +4940,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4801,6 +4967,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4827,6 +4994,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4853,6 +5021,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4879,6 +5048,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4909,6 +5079,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4939,6 +5110,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4969,6 +5141,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4999,6 +5172,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5029,6 +5203,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5059,6 +5234,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5089,6 +5265,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "(Nếu chọn 3 thì chọn abc)",
+"flag": "",
 "imgs": []
 },
 {
@@ -5119,6 +5296,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5149,6 +5327,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5179,6 +5358,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5209,6 +5389,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5239,6 +5420,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5265,6 +5447,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "(Kiểu hỏi khác: Đâu là quan điểm đúng với tư tưởng Hồ Chí Minh về người cách mạng)",
+"flag": "",
 "imgs": []
 },
 {
@@ -5291,6 +5474,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5317,6 +5501,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5347,6 +5532,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5377,6 +5563,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "(Kiểu hỏi khác: Giai đoạn nào sau đây hình thành cơ bản tư tưởng Hồ Chí Minh trong việc tìm thấy con đường cứu nước, giải phóng dân tộc ?\nA. 1911 đến 1930\nB. 1911 đến 1920\nC. 1911 đến 1935\nD. 1908 đến 1911)",
+"flag": "",
 "imgs": []
 },
 {
@@ -5403,6 +5590,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5429,6 +5617,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5455,6 +5644,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5485,6 +5675,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5515,6 +5706,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5545,6 +5737,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5575,6 +5768,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5605,6 +5799,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5635,6 +5830,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5661,6 +5857,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5691,6 +5888,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5721,6 +5919,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5751,6 +5950,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5777,6 +5977,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5807,6 +6008,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5833,6 +6035,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5863,6 +6066,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5889,6 +6093,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5919,6 +6124,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5949,6 +6155,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "(Kiểu hỏi khác:\n- Đâu là quan điểm của Hồ Chí Minh về bản chất con người?\n- Theo Hồ Chí Minh: Con người có tính xã hội, là con người xã hội, thành viên của một cộng đồng xã hội. Được hiểu là? -> Quan điểm của Hồ Chí Minh về xây dựng con người.)",
+"flag": "",
 "imgs": []
 },
 {
@@ -5975,6 +6182,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6005,6 +6213,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6035,6 +6244,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6065,6 +6275,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6095,6 +6306,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6125,6 +6337,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6155,6 +6368,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6185,6 +6399,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6215,6 +6430,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6245,6 +6461,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6271,6 +6488,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6301,6 +6519,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6331,6 +6550,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6357,6 +6577,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6387,6 +6608,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6417,6 +6639,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "(Kiểu hỏi khác: Một trong những yêu cầu cơ bản trong nghiên cứu tư tưởng Hồ Chí Minh là:\nA. Đảm bảo thống nhất giữ nguyên tắc tính đảng và tính khoa học\nB. Đảm bảo thống nhất tính thực chứng và duy lý\nC. Đảm bảo thống nhất giữa khoa học và thực tiễn\nD. Đảm bảo tính thực chứng và khoa học)",
+"flag": "",
 "imgs": []
 },
 {
@@ -6447,6 +6670,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "(Tiếng Pháp là ngoại ngữ mà Bác Hồ được học đầu tiên, trên cả hai phương diện học chữ và học nói, còn tiếng Trung khi nhỏ tuổi thì Bác chỉ được học chữ chứ không được học nói.)",
+"flag": "",
 "imgs": []
 },
 {
@@ -6473,6 +6697,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6503,6 +6728,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6529,6 +6755,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6559,6 +6786,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6589,6 +6817,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6619,6 +6848,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6649,6 +6879,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6679,6 +6910,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6709,6 +6941,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6739,6 +6972,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6769,6 +7003,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6799,6 +7034,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6825,6 +7061,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6851,6 +7088,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6881,6 +7119,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6911,6 +7150,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6937,6 +7177,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6963,6 +7204,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6993,6 +7235,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7023,6 +7266,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7053,6 +7297,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7079,6 +7324,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7109,6 +7355,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7139,6 +7386,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7169,6 +7417,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7199,6 +7448,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7225,6 +7475,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7251,6 +7502,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7277,6 +7529,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7303,6 +7556,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7333,6 +7587,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7363,6 +7618,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7393,6 +7649,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "(Kiểu hỏi khác: Đâu là luận điểm của Hồ Chí Minh?\nA. Hãy xóa bỏ tình trạng người bóc lột người thì tình trạng dân tộc này bóc lột dân tộc khác sẽ bị xóa\nB. Khi mà sự đối kháng giữa các giai cấp trong nội bộ dân tộc không còn nữa thì sự thù địch giữa các dân tộc cũng đồng thời mất theo.\nC. Giải phóng dân tộc gắn với giải phóng giai cấp, trong đó giải phóng dân tộc là trước hết, trên hết\nD. Giải phóng giai cấp là nhiệm vụ hàng đầu, là điều kiện tiên quyết trong giải phóng dân tộc.)",
+"flag": "",
 "imgs": []
 },
 {
@@ -7423,6 +7680,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7449,6 +7707,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7479,6 +7738,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7505,6 +7765,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7531,6 +7792,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7561,6 +7823,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7591,6 +7854,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "(Kiểu hỏi khác: Giai đoạn nào sau đây Hồ Chí Minh bổ sung và hoàn thiện tư tưởng của mình?\nA. 1911 đến 1920\nB. 1930 đến 1969\nC. 1941 đến 1969\nD. 1921 đến 1930)",
+"flag": "",
 "imgs": []
 },
 {
@@ -7621,6 +7885,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7651,6 +7916,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7681,6 +7947,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7711,6 +7978,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7741,6 +8009,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "(Kiểu hỏi khác: Theo Hồ Chí Minh, Đảng Lao động Việt Nam là Đảng của ai?)",
+"flag": "",
 "imgs": []
 },
 {
@@ -7771,6 +8040,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "(Kiểu hỏi khác: Trong tư tưởng Hồ Chí Minh, lực lượng nào là chủ thể của khối đại đoàn kết dân tộc?\nA. Công nhân\nB. Công - nông\nC. Nhân dân\nD. Không xác định lực lượng chủ thể)",
+"flag": "",
 "imgs": []
 },
 {
@@ -7797,6 +8067,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7827,6 +8098,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7853,6 +8125,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7883,6 +8156,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7913,6 +8187,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7939,6 +8214,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7969,6 +8245,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7995,6 +8272,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "(Kiểu hỏi khác: Theo Hồ Chí Minh, tham ô, lãng phí được ví như giặc gì?\nA. Ngoại xâm\nB. Nội xâm\nC. Mỹ\nD. Giặc dốt)",
+"flag": "",
 "imgs": []
 },
 {
@@ -8025,6 +8303,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8051,6 +8330,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8081,6 +8361,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8107,6 +8388,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8137,6 +8419,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8167,6 +8450,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8197,6 +8481,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8227,6 +8512,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8257,6 +8543,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8283,6 +8570,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8313,6 +8601,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8343,6 +8632,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "(Kiểu hỏi khác: Chọn phương án chính xác nhất điền vào chỗ trống. Đại đoàn kết dân tộc là một ...... hàng đầu của cách mạng Việt Nam\")",
+"flag": "",
 "imgs": []
 },
 {
@@ -8373,6 +8663,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8399,6 +8690,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8429,6 +8721,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8455,6 +8748,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8481,6 +8775,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8511,6 +8806,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8541,6 +8837,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "(Kiểu hỏi khác: Theo Hồ Chí Minh, vai trò của nhân dân là gì?)",
+"flag": "",
 "imgs": []
 },
 {
@@ -8571,6 +8868,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8601,6 +8899,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8631,6 +8930,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8661,6 +8961,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8691,6 +8992,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8721,6 +9023,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8751,6 +9054,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8781,6 +9085,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "(Kiểu hỏi khác: Đầu là câu trả lời chính xác nhất trong tác phẩm Di Chúc của Chủ tịch Hồ Chí Minh?)",
+"flag": "",
 "imgs": []
 },
 {
@@ -8811,6 +9116,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "(Kiểu hỏi khác; Trong Di chúc, Người viết: \"Đảng ta là một Đảng cầm quyền. Mỗi đảng viên và cán bộ phải thật sự thấm nhuần.., thật sự cần kiệm liêm chính, chí công vô tư. Hãy điền từ còn thiếu vào dầu ...?\nA. Tư tưởng cách mạng\nB. Cách thức cách mạng\nC. Đạo đức cách mạng\nD. Phương pháp cách mạng)",
+"flag": "",
 "imgs": []
 },
 {
@@ -8841,6 +9147,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8871,6 +9178,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8901,6 +9209,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8931,6 +9240,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8961,6 +9271,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8991,6 +9302,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9021,6 +9333,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9051,6 +9364,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "Tài liệu ghi đáp án B nhưng in đậm D. Tra web chưa tìm được câu gốc; B hợp lý hơn theo nội dung (độ tin cậy trung bình).",
 "imgs": []
 },
 {
@@ -9081,6 +9395,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9107,6 +9422,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9137,6 +9453,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9167,6 +9484,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9197,6 +9515,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9227,6 +9546,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9253,6 +9573,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9279,6 +9600,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9309,6 +9631,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9339,6 +9662,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9369,6 +9693,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9399,6 +9724,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9429,6 +9755,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9455,6 +9782,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9481,6 +9809,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9511,6 +9840,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9541,6 +9871,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9571,6 +9902,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9601,6 +9933,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9631,6 +9964,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9661,6 +9995,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9691,6 +10026,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9721,6 +10057,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9751,6 +10088,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9781,6 +10119,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9811,6 +10150,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9841,6 +10181,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9871,6 +10212,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9901,6 +10243,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9931,6 +10274,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9961,6 +10305,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9991,6 +10336,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10021,6 +10367,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10051,6 +10398,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10081,6 +10429,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10111,6 +10460,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10137,6 +10487,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10167,6 +10518,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10193,6 +10545,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10219,6 +10572,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10249,6 +10603,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10279,6 +10634,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10309,6 +10665,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10335,6 +10692,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10365,6 +10723,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10395,6 +10754,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "(Chọn đáp án chọn tất cả nếu có)\n(Nếu hỏi: Đâu không phải là một ý nghĩa của giải phóng dân tộc theo Hồ Chí Minh? => D)",
+"flag": "",
 "imgs": []
 },
 {
@@ -10425,6 +10785,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10455,6 +10816,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10485,6 +10847,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10515,6 +10878,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10545,6 +10909,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10575,6 +10940,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10605,6 +10971,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10635,6 +11002,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10661,6 +11029,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10687,6 +11056,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10717,6 +11087,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10747,6 +11118,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10777,6 +11149,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10807,6 +11180,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10837,6 +11211,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10863,6 +11238,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10889,6 +11265,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10915,6 +11292,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "(Kiểu hỏi khác: Hồ Chí Minh cho rằng:\nA. Sự ra đời của CNXH trên phạm vi quốc tế là quy luật phát triển của lịch sử xã hội\nB. Sự ra đời của CNXH trên phạm vi quốc tế là quy luật phát triển của nhân loại\nC. Sự ra đời của CNXH trên phạm vi quốc tế là quy luật phát triển của lịch sử thế giới)",
+"flag": "",
 "imgs": []
 },
 {
@@ -10945,6 +11323,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10971,6 +11350,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11001,6 +11381,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11027,6 +11408,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11057,6 +11439,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11087,6 +11470,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11117,6 +11501,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11139,6 +11524,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11169,6 +11555,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11199,6 +11586,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11229,6 +11617,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11259,6 +11648,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11285,6 +11675,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11311,6 +11702,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11341,6 +11733,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11371,6 +11764,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11401,6 +11795,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11427,6 +11822,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11457,6 +11853,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11487,6 +11884,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11517,6 +11915,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "(Kiểu hỏi khác: Theo Hồ Chí Minh, cách mạng xã hội chủ nghĩa phải tiến hành do ai lãnh đạo?\nA. Giai cấp nông dân và công nhân lãnh đạo\nB. Giai cấp công nhân lãnh đạo\nC. Tầng lớp trí thức lãnh đạo\nD. Giai cấp nông dân lãnh đạo)",
+"flag": "",
 "imgs": []
 },
 {
@@ -11547,6 +11946,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11573,6 +11973,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11603,6 +12004,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11633,6 +12035,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11663,6 +12066,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11693,6 +12097,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11723,6 +12128,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11749,6 +12155,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11775,6 +12182,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11805,6 +12213,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11835,6 +12244,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11865,6 +12275,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11895,6 +12306,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11925,6 +12337,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11955,6 +12368,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11985,6 +12399,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12011,6 +12426,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12037,6 +12453,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12063,6 +12480,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12093,6 +12511,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12123,6 +12542,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12153,6 +12573,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12179,6 +12600,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12205,6 +12627,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12235,6 +12658,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12265,6 +12689,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12295,6 +12720,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12325,6 +12751,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12355,6 +12782,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12385,6 +12813,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12411,6 +12840,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12441,6 +12871,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12471,6 +12902,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12501,6 +12933,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12531,6 +12964,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12561,6 +12995,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12591,6 +13026,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12621,6 +13057,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12647,6 +13084,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12673,6 +13111,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "(Kiểu hỏi khác: Nội dung lớn trong xây dựng nguyên tắc đoàn kết quốc tế của Hồ Chí Minh là gì?\nA. Đoàn kết trên cơ sở thống nhất mục tiêu, và lợi ích có lý, có tình\nB. Đoàn kết trên cơ sở dân chủ\nC. Hợp tác quốc tế trên cơ sở giữ vững toàn vẹn lãnh thổ\nD. Kết hợp sức mạnh dân tộc và sức mạnh thời đại)",
+"flag": "",
 "imgs": []
 },
 {
@@ -12703,6 +13142,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "(Kiểu hỏi khác: Khẩu hiệu chiến lược: \"Vô sản toàn thế giới và các dân tộc bị áp bức, đoàn kết lại\" là của ai?)",
+"flag": "",
 "imgs": []
 },
 {
@@ -12729,6 +13169,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12755,6 +13196,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "(Kiểu hỏi khác: Trong Tư tưởng Hồ Chí Minh nhà nước thượng tôn pháp luật quản lý đất nước bằng:\n-> Hiến pháp và Pháp luật)",
+"flag": "",
 "imgs": []
 },
 {
@@ -12785,6 +13227,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12815,6 +13258,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12841,6 +13285,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12871,6 +13316,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12897,6 +13343,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12923,6 +13370,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12949,6 +13397,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12975,6 +13424,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -13001,6 +13451,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -13031,6 +13482,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -13061,6 +13513,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -13087,6 +13540,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -13117,6 +13571,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -13143,6 +13598,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -13173,6 +13629,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -13203,6 +13660,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -13229,6 +13687,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -13255,6 +13714,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -13285,6 +13745,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -13311,6 +13772,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -13341,6 +13803,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -13371,6 +13834,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -13401,6 +13865,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -13431,6 +13896,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -13457,6 +13923,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -13487,6 +13954,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -13513,6 +13981,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -13539,6 +14008,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -13565,6 +14035,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -13591,6 +14062,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -13621,6 +14093,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -13651,6 +14124,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -13681,6 +14155,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -13707,6 +14182,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "(Kiểu hỏi khác: Theo Hồ Chí Minh thực hiện đại đoàn kết dân tộc phải gắn liền với đoàn kết quốc tế nhằm mục đích gì?\nA. Giữ gìn sức mạnh dân tộc\nB. Giữ gìn sức mạnh thời đại\nC. Tăng cường sức mạnh thời đại\nD. Tạo sức mạnh tổng hợp cho cách mạng chiến thắng kẻ thù)",
+"flag": "",
 "imgs": []
 },
 {
@@ -13733,6 +14209,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -13763,6 +14240,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -13793,6 +14271,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -13823,6 +14302,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -13853,6 +14333,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -13879,6 +14360,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -13905,6 +14387,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -13935,6 +14418,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -13961,6 +14445,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -13991,6 +14476,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -14021,6 +14507,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -14047,6 +14534,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -14077,6 +14565,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -14107,6 +14596,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -14137,6 +14627,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -14167,6 +14658,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -14193,6 +14685,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -14219,6 +14712,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -14249,6 +14743,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -14279,6 +14774,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -14309,6 +14805,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -14335,6 +14832,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -14365,6 +14863,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -14395,6 +14894,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -14425,6 +14925,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -14455,6 +14956,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -14485,6 +14987,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -14511,6 +15014,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -14541,6 +15045,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -14571,6 +15076,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -14601,6 +15107,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -14631,6 +15138,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -14657,6 +15165,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -14683,6 +15192,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -14713,6 +15223,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -14743,6 +15254,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -14769,6 +15281,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -14795,6 +15308,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -14821,6 +15335,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -14851,6 +15366,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -14877,6 +15393,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -14903,6 +15420,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -14929,6 +15447,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -14959,6 +15478,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -14989,6 +15509,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -15015,6 +15536,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -15041,6 +15563,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -15071,6 +15594,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -15097,6 +15621,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -15127,6 +15652,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -15157,6 +15683,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -15183,6 +15710,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -15213,6 +15741,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -15239,6 +15768,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -15269,6 +15799,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -15295,6 +15826,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -15325,6 +15857,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "(Kiểu hỏi khác: Theo quan điểm của Hồ Chí Minh đối với một quốc gia, cần, kiệm, liêm, chính là thước đo sự giàu có về vật chất, vững mạnh về tinh thần. Quan điểm đó thể hiện điều gì?)",
+"flag": "",
 "imgs": []
 },
 {
@@ -15351,6 +15884,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -15377,6 +15911,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -15403,6 +15938,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -15433,6 +15969,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -15459,6 +15996,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -15489,6 +16027,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -15519,6 +16058,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -15549,6 +16089,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -15579,6 +16120,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -15605,6 +16147,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -15631,6 +16174,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -15657,6 +16201,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -15687,6 +16232,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -15713,6 +16259,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -15739,6 +16286,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -15765,6 +16313,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -15795,6 +16344,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -15825,6 +16375,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -15855,6 +16406,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -15881,6 +16433,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -15911,6 +16464,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -15941,6 +16495,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -15971,6 +16526,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -16001,6 +16557,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -16027,6 +16584,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -16057,6 +16615,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -16087,6 +16646,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -16117,6 +16677,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -16147,6 +16708,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -16177,6 +16739,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -16207,6 +16770,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -16233,6 +16797,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -16267,6 +16832,7 @@ window.QUESTIONS = [
 "E"
 ],
 "note": "(Đề gốc trong tài liệu bị chép nhầm thành \"Bảo đảm dân chủ trong việc xác lập quyền lực của nhân dân.\" – đã sửa lại đề cho khớp với các phương án.)",
+"flag": "Đề trong tài liệu bị chép nhầm, đã sửa lại đề; chưa tìm được đề gốc để xác nhận.",
 "imgs": []
 },
 {
@@ -16297,6 +16863,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -16327,6 +16894,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -16357,6 +16925,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -16387,6 +16956,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -16417,6 +16987,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -16447,6 +17018,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -16477,6 +17049,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -16507,6 +17080,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -16537,6 +17111,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -16563,6 +17138,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -16593,6 +17169,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -16619,6 +17196,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -16649,6 +17227,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -16679,6 +17258,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -16709,6 +17289,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -16739,6 +17320,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -16769,6 +17351,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -16795,6 +17378,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -16825,6 +17409,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -16855,6 +17440,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -16885,6 +17471,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -16915,6 +17502,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -16945,6 +17533,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -16975,6 +17564,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -17005,6 +17595,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -17035,6 +17626,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -17065,6 +17657,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -17095,6 +17688,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -17121,6 +17715,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -17151,6 +17746,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -17177,6 +17773,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -17207,6 +17804,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -17237,6 +17835,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -17267,6 +17866,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -17297,6 +17897,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -17327,6 +17928,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -17357,6 +17959,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -17387,6 +17990,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -17417,6 +18021,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -17447,6 +18052,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -17473,6 +18079,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -17503,6 +18110,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -17533,6 +18141,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -17563,6 +18172,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -17589,6 +18199,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -17619,6 +18230,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -17649,6 +18261,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -17679,6 +18292,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -17709,6 +18323,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -17739,6 +18354,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -17769,6 +18385,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -17799,6 +18416,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -17829,6 +18447,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -17855,6 +18474,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -17885,6 +18505,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -17915,6 +18536,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -17945,6 +18567,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -17975,6 +18598,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -18005,6 +18629,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -18035,6 +18660,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -18065,6 +18691,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -18095,6 +18722,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "Tài liệu ghi đáp án C nhưng in đậm D. Chưa tìm được câu gốc; C đúng theo giáo trình (độ tin cậy trung bình).",
 "imgs": []
 },
 {
@@ -18121,6 +18749,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -18151,6 +18780,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -18181,6 +18811,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -18211,6 +18842,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -18241,6 +18873,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -18271,6 +18904,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -18301,6 +18935,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -18331,6 +18966,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -18361,6 +18997,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -18391,6 +19028,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "(Kiểu hỏi khác:\n- Con đường cứu nước của Hồ Chí Minh là:\n- Nội dung cốt lõi của tư tưởng Hồ Chí Minh là: )",
+"flag": "",
 "imgs": []
 },
 {
@@ -18421,6 +19059,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -18451,6 +19090,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -18481,6 +19121,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -18513,6 +19154,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -18543,6 +19185,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -18573,6 +19216,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -18603,6 +19247,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -18633,6 +19278,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -18663,6 +19309,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -18693,6 +19340,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -18723,6 +19371,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -18753,6 +19402,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -18783,6 +19433,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -18813,6 +19464,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -18843,6 +19495,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -18873,6 +19526,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -18903,6 +19557,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "(Tài liệu không ghi dòng đáp án; đáp án lấy theo phương án in đậm.)",
+"flag": "",
 "imgs": []
 }
 ];
